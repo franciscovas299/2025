@@ -36,6 +36,7 @@ $log_entry = date('Y-m-d H:i:s') . " | TXN: $transaction_id | Client: $client_tr
 @file_put_contents($log_file, $log_entry, FILE_APPEND);
 ?>
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
